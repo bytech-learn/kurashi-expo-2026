@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;color:#2b2b2b;background:#faf7f2;line-height:1.8}
+.note{background:#fff3c4;color:#6b5400;text-align:center;font-size:14px;padding:6px 12px}
+header{background:#3f6b5a;color:#fff}header .in{max-width:1080px;margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between}
+header .logo{font-weight:700;font-size:20px;letter-spacing:.04em}header nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:15px}
+header nav a.on{border-bottom:2px solid #f3d28b}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+.hero{background:#e8efe9;border-radius:14px;padding:40px 36px;margin-bottom:32px}.hero h1{margin:0 0 8px;font-size:32px}.hero p{margin:0}
+h2{font-size:22px;border-left:6px solid #3f6b5a;padding-left:12px;margin:36px 0 16px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}th,td{padding:12px 16px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}th{background:#f1ece3;width:200px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}.card .booth{display:inline-block;background:#3f6b5a;color:#fff;border-radius:6px;padding:0 10px;font-size:14px;margin-bottom:6px}
+.card h3{margin:4px 0 6px;font-size:18px}.card p{margin:0;font-size:14px;color:#555}
+.map{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;background:#fff;padding:16px;border-radius:12px}.map div{border:1px solid #cfd8d2;border-radius:6px;padding:10px 6px;text-align:center;font-size:13px}.map .me{background:#f3d28b;border-color:#d9a93c;font-weight:700}
+.login{max-width:420px;margin:24px auto;background:#fff;border-radius:14px;padding:28px 32px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.login label{display:block;font-size:14px;margin:14px 0 4px}.login input{width:100%;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+.login button{margin-top:20px;width:100%;padding:12px;border:0;border-radius:8px;background:#3f6b5a;color:#fff;font-size:16px;cursor:pointer}
+.small{font-size:13px;color:#777}#mypage{display:none}
+footer{text-align:center;font-size:13px;color:#888;padding:24px}
